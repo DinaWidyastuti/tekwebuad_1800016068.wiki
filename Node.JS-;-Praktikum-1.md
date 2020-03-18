@@ -1,4 +1,4 @@
-Ulasan mengenai Node.js
+- Ulasan mengenai Node.js
 
 Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbasis web dan ditulis dalam sintaks bahasa pemrograman JavaScript. Bila selama ini kita mengenal JavaScript sebagai bahasa pemrograman yang berjalan di sisi client / browser saja, maka Node.js ada untuk melengkapi peran JavaScript sehingga bisa juga berlaku sebagai bahasa pemrograman yang berjalan di sisi server, seperti halnya PHP, Ruby, Perl, dan sebagainya. Node.js dapat berjalan di sistem operasi Windows, Mac OS X dan Linux tanpa perlu ada perubahan kode program. Node.js memiliki pustaka server HTTP sendiri sehingga memungkinkan untuk menjalankan server web tanpa menggunakan program server web seperti Apache atau Nginx.
 Untuk mengeksekusi Javascript sebagai bahasa server diperlukan engine yang cepat dan mempunyai performansi yang bagus. Engine Javascript dari Google bernama V8-lah yang dipakai oleh Node.js yang juga merupakan engine yang dipakai oleh browser Google Chrome.
@@ -79,3 +79,4 @@ Tunggu beberapa saat, karena proses ini membutuhkan “koneksi internet” diman
 Jika berhasil, kemudian ketik perintah cordova create aplikasiku. Perintah tersebut akan membuat folder project Cordova baru bernama aplikasiku
 Jika folder aplikasiku tersedia, maka Pembaca telah berhasil melakukan instalasi Cordova melalui NPM NodeJS
 Untuk tutorial selanjutnya, penulis akan membahas lebih dalam mengenai development Phonegap menggunakan CLI dengan Integrasi Eclipse dan Genymotion untuk simulasi aplikasi.
+
