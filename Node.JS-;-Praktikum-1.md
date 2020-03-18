@@ -80,3 +80,5 @@ Jika berhasil, kemudian ketik perintah cordova create aplikasiku. Perintah terse
 Jika folder aplikasiku tersedia, maka Pembaca telah berhasil melakukan instalasi Cordova melalui NPM NodeJS
 Untuk tutorial selanjutnya, penulis akan membahas lebih dalam mengenai development Phonegap menggunakan CLI dengan Integrasi Eclipse dan Genymotion untuk simulasi aplikasi.
 
+- Hasil Instalasi
+![node js_npm](https://user-images.githubusercontent.com/62318756/76927373-59318700-6911-11ea-9d21-3fd74be40cc5.png)
