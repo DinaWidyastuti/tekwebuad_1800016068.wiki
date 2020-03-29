@@ -15,6 +15,7 @@
 ![](![3](https://user-images.githubusercontent.com/62318756/77839817-936d1500-71aa-11ea-8d7a-10e88bee3137.png))
 
 7. Kemudian buka local host tadi maka tampilan yang sudah di buat akan muncul
+![4](https://user-images.githubusercontent.com/62318756/77839821-97009c00-71aa-11ea-87c4-4d976159eccf.png)
 
 8. Langkah selanjutnya yaitu mengupload file2 project yang telah di buat ke dalam repositori github
 
