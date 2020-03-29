@@ -2,7 +2,7 @@
 1. Pertama buatlah folder baru di local disk c bernama “local project”
 
 2. Kemudian buka cmd lalu pastikan terlebih dahulu apakah angular sudah terinstal apa belum
-
+![1 1](https://user-images.githubusercontent.com/62318756/77839957-0d51ce00-71ac-11ea-9238-5f45c339c579.png)
 
 3. Kemudian buat folder baru di dalam diretori local project bernama “tekweb1800016068” melalui cmd lalu pilih format CSS
 
