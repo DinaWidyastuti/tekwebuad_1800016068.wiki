@@ -9,7 +9,7 @@
 4. Setelah berhasil di buat maka akan terdapat kode untuk mengakses nya yaitu “localhost:2400”
 
 5. Lalu buat tampilan local host melalui code yang telah masuk dalam folder yang sudah di buat tadi, dengan cara buat file baru bernama “halaman-utama.html” lalu buat tampilannya disitu
-
+![](![2](https://user-images.githubusercontent.com/62318756/77839811-8ea86100-71aa-11ea-85e3-5fa2f2891886.png))
 
 6. Setelah di buat lalu panggil nama file tersebut di dalam app.component.ts
 
