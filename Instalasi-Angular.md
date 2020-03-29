@@ -1,0 +1,15 @@
+Langkah – langkah
+-Pertama buatlah folder baru di local disk c bernama “local project”
+-Kemudian buka cmd lalu pastikan terlebih dahulu apakah angular sudah terinstal apa belum
+-Kemudian buat folder baru di dalam diretori local project bernama “tekweb1800016068” melalui cmd lalu pilih format CSS
+-Setelah berhasil di buat maka akan terdapat kode untuk mengakses nya yaitu “localhost:2400”
+-Lalu buat tampilan local host melalui code yang telah masuk dalam folder yang sudah di buat tadi, dengan cara buat file baru bernama “halaman-utama.html” lalu buat tampilannya disitu
+-Setelah di buat lalu panggil nama file tersebut di dalam app.component.ts
+-Kemudian buka local host tadi maka tampilan yang sudah di buat akan muncul
+-Langkah selanjutnya yaitu mengupload file2 project yang telah di buat ke dalam repositori github
+-Buka github lalu masuk pada menu code
+-Setelah itu buka folder yang akan di upload lalu klik kanan pada folder tersebut kemudian pilih “git bush here” (pastikan aplikasi git anda telah ter instal)
+-Kemudian pada jendela git pastikan terlebih dahulu semua file telah di masukkan pada git tersebut
+-Langkah selanjutnya yaitu memasukkan file yang sudah ada di git kedalam git hub, dengan cara ketikkan kode url yang ada pada halaman menu code di git hub anda
+-Setelah mengetikkan kode nya lalu refresh halaman git hub anda kemudian akan tampil file file yang telah anda masukkan
+-Selesai.
