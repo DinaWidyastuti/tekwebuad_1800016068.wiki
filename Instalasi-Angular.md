@@ -1,6 +1,7 @@
 Langkah – langkah
 -Pertama buatlah folder baru di local disk c bernama “local project”
 -Kemudian buka cmd lalu pastikan terlebih dahulu apakah angular sudah terinstal apa belum
+![](![1](https://user-images.githubusercontent.com/62318756/77839711-4dfc1800-71a9-11ea-8193-082f3e57a48d.png))
 -Kemudian buat folder baru di dalam diretori local project bernama “tekweb1800016068” melalui cmd lalu pilih format CSS
 -Setelah berhasil di buat maka akan terdapat kode untuk mengakses nya yaitu “localhost:2400”
 -Lalu buat tampilan local host melalui code yang telah masuk dalam folder yang sudah di buat tadi, dengan cara buat file baru bernama “halaman-utama.html” lalu buat tampilannya disitu
