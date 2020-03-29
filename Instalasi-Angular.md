@@ -28,5 +28,7 @@
 12. Langkah selanjutnya yaitu memasukkan file yang sudah ada di git kedalam git hub, dengan cara ketikkan kode url yang ada pada halaman menu code di git hub anda
 
 13. Setelah mengetikkan kode nya lalu refresh halaman git hub anda kemudian akan tampil file file yang telah anda masukkan
+![5](https://user-images.githubusercontent.com/62318756/77839828-99fb8c80-71aa-11ea-9978-551799a56bab.png)
+
 
 14. Selesai.
