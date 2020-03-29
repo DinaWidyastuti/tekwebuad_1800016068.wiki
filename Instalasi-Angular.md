@@ -1,6 +1,6 @@
 #Langkah – langkah
 1. Pertama buatlah folder baru di local disk c bernama “local project”
-# 
+
 2. Kemudian buka cmd lalu pastikan terlebih dahulu apakah angular sudah terinstal apa belum
 ![](![1](https://user-images.githubusercontent.com/62318756/77839711-4dfc1800-71a9-11ea-8193-082f3e57a48d.png))
 
@@ -9,6 +9,7 @@
 4. Setelah berhasil di buat maka akan terdapat kode untuk mengakses nya yaitu “localhost:2400”
 
 5. Lalu buat tampilan local host melalui code yang telah masuk dalam folder yang sudah di buat tadi, dengan cara buat file baru bernama “halaman-utama.html” lalu buat tampilannya disitu
+
 
 6. Setelah di buat lalu panggil nama file tersebut di dalam app.component.ts
 
