@@ -1,4 +1,5 @@
-Langkah – langkah
+#Langkah – langkah
+
 1.	Pada pertemuan ke empat ini kita akan membuat url yang akan di arahkan ke halaman yang di tuju
 
 2.	Pertama pastikan telah mengaktifkan CMD nya untuk menjalankan aplikasinya dengan mengetikkan ng serve
@@ -25,7 +26,10 @@ Langkah – langkah
 
 ![studentteacher](https://user-images.githubusercontent.com/62318756/78165034-eed22800-7474-11ea-9119-ab3b9aff1f02.PNG)
 
+9.	Langkah terakhir yaitu mengupload nya kedalam github (mengupdate repositori yang ada)
 
-9.	Jadi setiap penambahan satu halaman itu minimal di setiap halamannya memliki satu component dan satu html dan setiap component atau halaman baru yang di buat itu harus di masukkan kedalam halaman utama, setelah di import dalam module utama harus di definisikan dalam deklarasi module nya, kemudian untuk mengatur URL dari halaman yang akan di tuju harus di atur dalam routing module.
+![update](https://user-images.githubusercontent.com/62318756/78166507-1aeea880-7477-11ea-862e-0156da0faea2.PNG)
+
+10.	Kesimpulan : Jadi setiap penambahan satu halaman itu minimal di setiap halamannya memliki satu component dan satu html dan setiap component atau halaman baru yang di buat itu harus di masukkan kedalam halaman utama, setelah di import dalam module utama harus di definisikan dalam deklarasi module nya, kemudian untuk mengatur URL dari halaman yang akan di tuju harus di atur dalam routing module.
 
 
